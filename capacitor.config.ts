@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'app.lovable.25c83e2d0a1d4a20b3001c3358cb5603',
+  appId: 'com.example.app',
   appName: 'Parcel Pro Mobile',
   webDir: 'dist',
   server: {
